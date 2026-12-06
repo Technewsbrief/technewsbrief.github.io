@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tech news from December 2026 · Tech News Brief</title>
+  <meta name="description" content="Every Tech News Brief story from December 2026: short summaries with links to the original reporting.">
+  <link rel="canonical" href="https://technewsbrief.net/archive/2026-12/">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta name="theme-color" content="#0F1525">
+  <meta property="og:site_name" content="Tech News Brief">
+  <meta property="og:title" content="Tech news from December 2026 · Tech News Brief">
+  <meta property="og:description" content="Every Tech News Brief story from December 2026: short summaries with links to the original reporting.">
+  <meta property="og:image" content="https://technewsbrief.net/logo-1080.png">
+  <meta property="og:url" content="https://technewsbrief.net/archive/2026-12/">
+  <style>
+    /* Colours from the technews.brief logo */
+    :root { --bg: #0F1525; --bg-top: #12192C; --bg-bottom: #080C17; --card: #182039; --text: #F6F7FB;
+             --secondary: #D3D4D9; --muted: #AAADB4; --accent: #6EDEC5; --line: #26304B;
+             --edge: #66728F; /* outlines of clickable chips: 3.35:1 on the card colour (WCAG 1.4.11) */ }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg) linear-gradient(135deg, var(--bg-top), var(--bg-bottom)) fixed; color: var(--text);
+           font: 16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+    .bar { height: 6px; background: var(--accent); }
+    main { max-width: 680px; margin: 0 auto; padding: 16px 16px 48px; }
+    /* Text navigation (Latest, Topics, Archive, About); tap height 44px */
+    .topbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 20px; }
+    nav.site { display: flex; flex-wrap: wrap; gap: 0 20px; margin-left: auto; font-size: 14px; }
+    nav.site a { color: var(--secondary); text-decoration: none; padding: 12px 0; }
+    nav.site a:hover, nav.site a[aria-current] { color: var(--accent); }
+    nav.site.bottom { margin: 24px 0 0; }
+    @media (max-width: 599px) { nav.site { margin-left: 0; } }
+    header h1 { margin: 4px 0 0; font-size: 28px; color: var(--accent); display: flex; align-items: center; gap: 12px; }
+    header h1 img { width: 44px; height: 46px; }
+    header .promise { font-size: 18px; line-height: 1.45; color: var(--text); margin: 12px 0 6px; max-width: 34em; }
+    header .stance { font-size: 14px; color: var(--muted); margin: 0 0 16px; }
+    /* Buttons: the filled one is the page's main action (follow on Threads) */
+    .cta { display: flex; flex-wrap: wrap; gap: 10px; }
+    .button { min-height: 44px; display: inline-flex; align-items: center; border-radius: 999px; padding: 0 22px;
+              font-weight: 700; font-size: 16px; text-decoration: none; }
+    .button.primary { background: var(--accent); color: var(--bg); }
+    .button.secondary { border: 1px solid var(--accent); color: var(--accent); }
+    .follow-card { background: var(--card); border: 1px solid var(--accent); border-radius: 14px; padding: 18px 16px;
+                   margin: 4px 0 16px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; }
+    .follow-card p { margin: 0; color: var(--secondary); max-width: 32em; }
+    .follow-card strong { color: var(--text); display: block; font-size: 17px; }
+    h2 { margin: 36px 0 12px; font-size: 14px; letter-spacing: .06em; text-transform: uppercase; color: var(--secondary); }
+    h2.day { color: var(--accent); }
+    .edition { margin: 0 0 8px; color: var(--muted); font-size: 13px; }
+    article { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px; margin-bottom: 12px; }
+    time { color: var(--muted); font-size: 13px; }
+    h3 { margin: 4px 0 8px; font-size: 19px; line-height: 1.3; }
+    ul { margin: 0 0 12px; padding-left: 20px; }
+    li { margin-bottom: 4px; }
+    /* Wider screens: a bigger headline, and body text sized for about 75 characters a line */
+    @media (min-width: 600px) { h3 { font-size: 22px; line-height: 1.25; } li { font-size: 17px; } }
+    .sources { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    .sources span { color: var(--muted); font-size: 13px; margin-right: 2px; }
+    /* Outlined, so the headline stays the first thing on the card; filled on hover */
+    .sources a { color: var(--accent); border: 1px solid var(--accent); padding: 0 12px; min-height: 36px;
+                  display: inline-flex; align-items: center; border-radius: 999px;
+                  text-decoration: none; font-weight: 600; font-size: 14px; }
+    .sources a:hover { background: var(--accent); color: var(--bg); }
+    .end { margin-top: 28px; color: var(--secondary); }
+    .end a { color: var(--accent); }
+    footer { margin-top: 40px; color: var(--muted); font-size: 13px; }
+    .empty { color: var(--muted); }
+    footer a { color: var(--accent); }
+    .about h2 { margin: 32px 0 8px; font-size: 20px; letter-spacing: 0; text-transform: none; color: var(--accent); }
+    .about p, .about li { color: var(--secondary); }
+    .about a { color: var(--accent); }
+    .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+    .tags a { color: var(--secondary); border: 1px solid var(--edge); padding: 3px 10px; border-radius: 999px;
+              text-decoration: none; font-size: 13px; }
+    .tags a:hover { border-color: var(--accent); color: var(--accent); }
+    .brand a { display: flex; align-items: center; gap: 10px; font-size: 20px; font-weight: 700;
+               color: var(--accent); text-decoration: none; }
+    .brand img { width: 32px; height: 34px; }
+    h1.topic { margin: 22px 0 8px; font-size: 30px; line-height: 1.2; }
+    .intro { color: var(--secondary); margin: 0 0 14px; }
+    .count { color: var(--muted); font-size: 14px; }
+    .count a { color: var(--accent); }
+    .topic-list a { display: block; background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+                    padding: 16px; margin-bottom: 12px; color: var(--text); text-decoration: none; }
+    .topic-list a:hover { border-color: var(--accent); }
+    .topic-list h3 { color: var(--accent); }
+    .topic-list p { margin: 0 0 6px; color: var(--secondary); font-size: 15px; }
+  </style>
+</head>
+<body>
+  <div class="bar"></div>
+  <main>
+    <header class="topbar">
+      <div class="brand"><a href="/"><img src="/logo-mark.svg" alt="">Tech News Brief</a></div>
+      <nav class="site" aria-label="Site"><a href="/">Latest</a><a href="/topics/">Topics</a><a href="/archive/">Archive</a><a href="/about/">About</a></nav>
+    </header>
+    <h1 class="topic">Tech news from December 2026</h1>
+    <p class="count">25 stories, newest first.</p>
+    <section>
+      <h2>Sunday 6 December</h2>
+      <article>
+        <time datetime="2026-12-06T15:53:02.499698+00:00">Sun 6 Dec · 15:53</time>
+        <h3>Space roundup: week to 6 December</h3>
+        <ul><li>Isar Aerospace plans 50-tonne reusable Spectrum Super Heavy rocket</li><li>BepiColumbo enters Mercury orbit after curtailed insertion burn</li><li>Pakistan&#x27;s first astronaut returns from China&#x27;s Tiangong station</li></ul>
+        <div class="sources"><span>Sources</span><a href="https://spaceflightnow.com/2026/12/01/germany-based-isar-aerospace-announces-plans-for-reusable-heavy-lift-rocket/" target="_blank" rel="noopener">1. Spaceflight Now ↗</a><a href="https://www.nasaspaceflight.com/2026/11/isar-50-ton-reusable-spectrum-super-heavy/" target="_blank" rel="noopener">1. NASASpaceflight ↗</a><a href="https://europeanspaceflight.com/isar-aerospace-unveils-plans-for-reusable-super-heavy-rocket/" target="_blank" rel="noopener">1. European Spaceflight ↗</a><a href="https://www.spacescout.info/2026/12/bepicolumbo-orbits-mercury-despite-curtailed-insertion-burn/" target="_blank" rel="noopener">2. Space Scout ↗</a><a href="https://spacepolicyonline.com/news/pakistans-first-astronaut-returns-to-earth-on-shenzhou-23/" target="_blank" rel="noopener">3. SpacePolicyOnline.com ↗</a></div>
+        <div class="tags"><a href="/topics/space-science/">Space and science</a></div>
+      </article>
+      <article>
+        <time datetime="2026-12-06T12:32:56.633892+00:00">Sun 6 Dec · 12:32</time>
+        <h3>Hisense smart TVs reportedly send viewing data to ad firm Nexxen</h3>
+        <ul><li>Researcher Gabriel Werneck says TVs turn audio into 72-bit codes</li><li>Codes and a permanent device ID are sent to Nexxen every 2.7 seconds</li><li>Turning off Personalized Ads did not stop the tracking</li><li>Stopping it requires turning off Agree to Enhanced Viewing Service</li><li>The setting is reportedly on by default on new Hisense TVs</li></ul>
+        <div class="sources"><span>Sources</span><a href="https://www.tomshardware.com/service-providers/tv-providers/researcher-exposes-how-hisense-smart-tvs-fingerprint-what-you-watch-every-2-7-seconds-from-ps5-games-to-google-tv-even-with-personalized-ads-disabled-units-send-72-bit-audio-codes-and-permanent-device-ids-to-nexxen" target="_blank" rel="noopener">Tom&#x27;s Hardware ↗</a></div>
+        <div class="tags"><a href="/topics/privacy-surveillance/">Privacy and surveillance</a><a href="/topics/smart-home/">Smart home</a></div>
+      </article>
+      <article>
+        <time datetime="2026-12-06T10:34:03.115858+00:00">Sun 6 Dec · 10:34</time>
+        <h3>Google &amp; Android roundup: week to 6 December</h3>
+        <ul><li>Google launches faster Gemini 4 Live voice model and Live Translate</li><li>Google plans AI training opt-out that keeps Search history</li><li>NSA warns of cryptography risks as AI firms back post-quantum move</li><li>YouTube TV raises base plan price by $7 to $90 per month</li></ul>
+        <div class="sources"><span>Sources</span><a href="https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/" target="_blank" rel="noopener">1. Ars Technica ↗</a><a href="https://www.androidauthority.com/gemini-4-live-and-live-translate-launch-3742277/" target="_blank" rel="noopener">1. Android Authority ↗</a><a href="https://www.theverge.com/tech/1048977/google-gemini-4-live-launch" target="_blank" rel="noopener">1. The Verge ↗</a><a href="https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history" target="_blank" rel="noopener">2. The Verge ↗</a><a href="https://www.engadget.com/2331512/google-is-adding-a-new-way-to-opt-out-of-its-ai-training-programs/" target="_blank" rel="noopener">2. Engadget ↗</a><a href="https://www.androidauthority.com/google-search-ai-training-opt-out-3741373/" target="_blank" rel="noopener">2. Android Authority ↗</a><a href="https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security" target="_blank" rel="noopener">3. The Verge ↗</a><a href="https://9to5google.com/2026/12/03/google-anthropic-openai-big-tech-encryption-push/" target="_blank" rel="noopener">3. 9to5Google ↗</a><a href="https://blog.google/innovation-and-ai/technology/safety-security/post-quantum-cryptography-statement/" target="_blank" rel="noopener">3. Google Blog ↗</a><a href="https://techcrunch.com/2026/12/03/youtube-tvs-base-plan-price-is-increasing-by-7/" target="_blank" rel="noopener">4. TechCrunch ↗</a><a href="https://www.engadget.com/2335101/youtube-tvs-base-plan-now-costs-90-per-month-after-the-latest-price-hike/" target="_blank" rel="noopener">4. Engadget ↗</a><a href="https://9to5google.com/2026/12/03/youtube-tv-standard-plan-90-price-hike/" target="_blank" rel="noopener">4. 9to5Google ↗</a></div>
+        <div class="tags"><a href="/topics/google-android/">Google &amp; Android</a></div>
+      </article>
+      <aside class="follow-card">
+        <p><strong>Get the next one in your feed.</strong>Follow technews.brief on Threads: up to five stories a day, every source linked.</p>
+        <a class="button primary" href="https://www.threads.com/@technews.brief" target="_blank" rel="noopener">Follow on Threads</a>
+      </aside>
+      <article>
+        <time datetime="2026-12-06T07:33:09.226478+00:00">Sun 6 Dec · 07:33</time>
+        <h3>CCDH report says TikTok feeds teen boys looksmaxxing and self-harm content</h3>
+        <ul><li>Center for Countering Digital Harm ran six accounts registered as 13-year-olds</li><li>Accounts that simulated body anxiety were shown harmful looksmaxxing content within eight minutes</li><li>Videos promoted disordered eating and bone smashing, according to The Looks Trap report</li><li>The report, published in November, says TikTok&#x27;s algorithm is shaping what young boys encounter</li></ul>
+        <div class="sources"><span>Sources</span><a href="https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/" target="_blank" rel="noopener">Ars Technica ↗</a></div>
+      </article>
+    </section>
+    <section>
+      <h2>Saturday 5 December</h2>
+      <article>
+        <time datetime="2026-12-05T18:53:10.933939+00:00">Sat 5 Dec · 18:53</time>
+        <h3>Attackers exploit OpenEMR health record bugs a day after disclosure</h3>
+        <ul><li>VulnCheck canaries recorded over 1,000 attacks from 12 IPs in 23 days</li><li>Attackers stole database credentials and planted webshells, VulnCheck says</li><li>No OpenEMR CVE was listed in CISA&#x27;s KEV catalog as of November 30</li><li>Users should update to OpenEMR 8.5.0, which fixes the eight CVEs</li></ul>
+        <div class="sources"><span>Sources</span><a href="https://www.vulncheck.com/blog/openemr-under-siege" target="_blank" rel="noopener">vulncheck.com ↗</a><a href="https://www.theregister.com/security/2026/12/04/attackers-batter-open-source-medical-record-system-a-day-after-bugs-disclosed/5314810" target="_blank" rel="noopener">The Register ↗</a></div>
+        <div class="tags"><a href="/topics/cybersecurity/">Cybersecurity and hacks</a></div>
+      </article>
+      <article>
+        <time datetime="2026-12-05T15:33:28.667788+00:00">Sat 5 Dec · 15:33</time>
+        <h3>Smart home roundup: week to 5 December</h3>
+        <ul><li>Apple adds Siri AI to HomePod mini 2 in 27.3 betas</li><li>Chamberlain&#x27;s new MyQ terms give it a perpetual license to user video</li><li>Google to end Assistant on speakers and displays in August 2027</li></ul>
+        <div class="sources"><span>Sources</span><a href="https://www.macrumors.com/2026/11/30/homepod-mini-2-siri-ai/" target="_blank" rel="noopener">1. MacRumors ↗</a><a href="https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license" target="_blank" rel="noopener">2. The Verge ↗</a><a href="https://www.androidauthority.com/google-assistant-to-gemini-upgrade-3741873/" target="_blank" rel="noopener">3. Android Authority ↗</a></div>
+        <div class="tags"><a href="/topics/smart-home/">Smart home</a></div>
+      </article>
+      <article>
+        <time datetime="2026-12-05T12:33:15.443815+00:00">Sat 5 Dec · 12:33</time>
+        <h3>Chrome to stop trusting P-256 certificate keys from March 2027</h3>
+        <ul><li>Chrome will stop trusting P-256 certificate authority keys on March 15, 2027</li><li>Sites still using those certificate chains after that date will show a full-page warning</li><li>Google urges certificate authorities to move to keys like P-384 or RSA-3072</li><li>Mozilla is also moving away from P-256, but without a three-month deadline</li></ul>
+        <div class="sources"><span>Sources</span><a href="https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/" target="_blank" rel="noopener">Ars Technica ↗</a><a href="https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707" target="_blank" rel="noopener">The Register ↗</a></div>
+        <div class="tags"><a href="/topics/cybersecurity/">Cybersecurity and hacks</a><a href="/topics/google-android/">Google &amp; Android</a></div>
+      </article>
+      <article>
+        <time datetime="2026-12-05T10:33:45.882927+00:00">Sat 5 Dec · 10:33</time>
+        <h3>Apple roundup: week to 5 December</h3>
+        <ul><li>Ninth Circuit denies Apple&#x27;s bid for early appeal in Apple Pay fee suit</li><li>UK Supreme Court overturns $502M Apple payout in Optis patent case</li><li>Apple strikes news publisher deals to expand Siri AI answers</li><li>Apple removes 19 fake Meta Ads Manager apps from App Store</li></ul>
+        <div class="sources"><span>Sources</span><a href="https://www.macrumors.com/2026/12/04/apple-loses-early-appeal-in-apple-pay-fees-lawsuit/" target="_blank" rel="noopener">1. MacRumors ↗</a><a href="https://9to5mac.com/2026/12/01/apple-loses-bid-to-appeal-class-certification-in-apple-pay-antitrust-case/" target="_blank" rel="noopener">1. 9to5Mac ↗</a><a href="https://www.macrumors.com/2026/12/02/apple-502-million-payout-optis-patent-dispute/" target="_blank" rel="noopener">2. MacRumors ↗</a><a href="https://9to5mac.com/2026/12/02/apple-wins-appeal-in-502m-optis-patent-case-due-to-two-mistakes-by-court/" target="_blank" rel="noopener">2. 9to5Mac ↗</a><a href="https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc" target="_blank" rel="noopener">3. The Verge ↗</a><a href="https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/" target="_blank" rel="noopener">3. TechCrunch ↗</a><a href="https://9to5mac.com/2026/11/30/apple-announces-siri-ai-upgrade-to-integrate-news-from-many-publishers/" target="_blank" rel="noopener">3. 9to5Mac ↗</a><a href="https://9to5mac.com/2026/12/02/apple-pulls-19-fake-meta-ads-manager-apps-from-the-app-store-following-security-investigation/" target="_blank" rel="noopener">4. 9to5Mac ↗</a><a href="https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/" target="_blank" rel="noopener">4. husseinsaleh.com ↗</a></div>
+        <div class="tags"><a href="/topics/apple/">Apple</a></div>
+      </article>
+      <article>
+        <time datetime="2026-12-05T07:33:42.553552+00:00">Sat 5 Dec · 07:33</time>
+        <h3>Chamberlain&#x27;s new myQ terms grant it a perpetual license to user data</h3>
+        <ul><li>Updated terms appear to give permanent access to MyQ data, including video</li><li>The content license is perpetual, irrevocable and freely sublicensable</li><li>Terms suggest video may train AI, with an opt-out possibly offered</li><li>Disabling AI features would not revoke the licenses already granted</li></ul>
+        <div class="sources"><span>Sources</span><a href="https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license" target="_blank" rel="noopener">The Verge ↗</a></div>
+      </article>
+    </section>
+    <section>
+      <h2>Friday 4 December</h2>
+      <article>
+        <time datetime="2026-12-04T18:33:19.721503+00:00">Fri 4 Dec · 18:33</time>
+        <h3>Phishers register their own devices in 305 organizations&#x27; Microsoft 365 networks</h3>
+        <ul><li>Huntress spotted 468 attacker device registrations in Microsoft Entra ID</li><li>Huntress traced 326 compromised accounts across 305 organizations in November</li><li>Attackers used device code phishing, including a fake Adobe-protected NDA lure</li><li>Registered devices keep access even if victims change their passwords</li></ul>
+        <div class="sources"><span>Sources</span><a href="https://www.theregister.com/security/2026/12/04/microsoft-365-phishers-make-themselves-at-home-in-hundreds-of-corporate-networks/5314595" target="_blank" rel="noopener">The Register ↗</a></div>
+        <div class="tags"><a href="/topics/cybersecurity/">Cybersecurity and hacks</a></div>
+      </article>
+      <article>
+        <time datetime="2026-12-04T15:32:57.639358+00:00">Fri 4 Dec · 15:32</time>
+        <h3>DoorDash says hackers used automated AI tools to access user data</h3>
+        <ul><li>Names, email addresses, phone numbers and delivery addresses were accessed</li><li>Some Dashers&#x27; delivery and referral bonus records may have been accessed</li><li>Passwords, full bank details and card data were not accessed</li><li>DoorDash has not said how many users were affected</li></ul>
+        <div class="sources"><span>Sources</span><a href="https://www.theregister.com/cyber-crime/2026/12/04/ai-wielding-crooks-help-themselves-to-doordash-user-data/5314694" target="_blank" rel="noopener">The Register ↗</a><a href="https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach" target="_blank" rel="noopener">The Verge ↗</a><a href="https://www.engadget.com/2335781/doordash-confirms-user-data-was-lost-in-ai-enabled-data-breach/" target="_blank" rel="noopener">Engadget ↗</a></div>
+        <div class="tags"><a href="/topics/cybersecurity/">Cybersecurity and hacks</a></div>
+      </article>
+      <article>
+        <time datetime="2026-12-04T12:33:13.827240+00:00">Fri 4 Dec · 12:33</time>
+        <h3>US banks share applicants&#x27; Social Security numbers with Reddit and X</h3>
+        <ul><li>Researchers at Melurna found more than half a dozen US banks sharing data</li><li>Shared data included emails, phone numbers and some Social Security numbers</li><li>Northwest Bank says it paused the data collection after being contacted</li><li>Researchers say hashing does not stop data being unscrambled</li></ul>
+        <div class="sources"><span>Sources</span><a href="https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/" target="_blank" rel="noopener">TechCrunch ↗</a></div>
+      </article>
+      <article>
+        <time datetime="2026-12-04T07:33:08.154224+00:00">Fri 4 Dec · 07:33</time>
+        <h3>Woolworths restricts Everyday Rewards after customer data breach</h3>
+        <ul><li>Cyber criminals accessed Woolworths&#x27; customer database without authorisation</li><li>Woolworths says 14 million members&#x27; personal information was compromised</li><li>Exposed data includes names, birth dates, addresses, emails and phone numbers</li><li>Credit cards, bank details and passwords were not accessed</li></ul>
+        <div class="sources"><span>Sources</span><a href="https://www.theregister.com/cyber-crime/2026/12/04/woolworths-suspends-loyalty-program-as-14-million-members-pii-compromised/5314540" target="_blank" rel="noopener">The Register ↗</a></div>
+        <div class="tags"><a href="/topics/cybersecurity/">Cybersecurity and hacks</a></div>
+      </article>
+    </section>
+    <section>
+      <h2>Thursday 3 December</h2>
+      <article>
+        <time datetime="2026-12-03T18:33:11.741426+00:00">Thu 3 Dec · 18:33</time>
+        <h3>IDC sees memory shortage and higher device prices lasting until 2028</h3>
+        <ul><li>Memory prices still rising, but 20 to 30 percent for Q4 2026, slower than before</li><li>IDC expects smartphone shipments to fall 14 percent in 2026 to 1.09 billion units</li><li>IDC expects PC shipments to fall 13.9 percent in 2026 to 255 million units</li><li>Prices not expected to stabilize before second half of 2028 at the earliest</li></ul>
+        <div class="sources"><span>Sources</span><a href="https://www.theregister.com/personal-tech/2026/12/03/pc-and-phone-buyers-face-another-two-years-of-memory-misery/5314342" target="_blank" rel="noopener">The Register ↗</a></div>
+      </article>
+      <article>
+        <time datetime="2026-12-03T15:33:31.092908+00:00">Thu 3 Dec · 15:33</time>
+        <h3>Old disc-burning driver can stop some Windows 11 PCs booting</h3>
+        <ul><li>Microsoft says recent Windows 11 updates clash with the PxHlpa64.sys driver</li><li>Affected PCs have VBS turned on and driver version 3.1.16 or earlier</li><li>Symptoms include repeated restarts and stalls at the Windows logo</li><li>Workaround renames the driver file; a fix is due in the coming days</li></ul>
+        <div class="sources"><span>Sources</span><a href="https://www.tomshardware.com/software/windows/windows-11-lockouts-being-caused-by-legacy-optical-disc-driver-says-microsoft-recent-updates-clash-with-a-driver-used-by-old-adobe-roxio-corel-and-sonic-software" target="_blank" rel="noopener">Tom&#x27;s Hardware ↗</a><a href="https://www.theregister.com/os-platforms/2026/12/03/old-disc-burning-driver-sends-windows-11-pcs-into-a-spin/5314197" target="_blank" rel="noopener">The Register ↗</a></div>
+      </article>
+      <article>
+        <time datetime="2026-12-03T12:33:28.673426+00:00">Thu 3 Dec · 12:33</time>
+        <h3>Tech giants urge faster encryption upgrade after NSA warning</h3>
+        <ul><li>Eight firms, including Google and OpenAI, back US post-quantum guidance</li><li>The NSA warns undisclosed AI discoveries pose a significant threat to encryption</li><li>CISA says AI advances do not present an immediate, widespread threat</li><li>Anthropic says its finding poses no practical threat to today&#x27;s systems</li></ul>
+        <div class="sources"><span>Sources</span><a href="https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/" target="_blank" rel="noopener">Wired ↗</a><a href="https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">BBC Technology ↗</a><a href="https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement" target="_blank" rel="noopener">The Verge ↗</a></div>
+      </article>
+      <article>
+        <time datetime="2026-12-03T07:33:42.808228+00:00">Thu 3 Dec · 07:33</time>
+        <h3>Apple&#x27;s iPhone Duo faces replacement screen shortage at stores</h3>
+        <ul><li>Bloomberg reports retail stores are short of replacement iPhone Duo screens</li><li>Apple first offered whole-unit replacements, then switched to repairs</li><li>An internal memo says the shortage will be resolved soon</li><li>Recent research reportedly shows the Duo outselling Samsung foldable models</li></ul>
+        <div class="sources"><span>Sources</span><a href="https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs" target="_blank" rel="noopener">The Verge ↗</a><a href="https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/" target="_blank" rel="noopener">TechCrunch ↗</a></div>
+        <div class="tags"><a href="/topics/apple/">Apple</a></div>
+      </article>
+    </section>
+    <section>
+      <h2>Wednesday 2 December</h2>
+      <article>
+        <time datetime="2026-12-02T18:33:08.172464+00:00">Wed 2 Dec · 18:33</time>
+        <h3>Instagram will limit reach of unlabeled realistic AI content</h3>
+        <ul><li>Realistic AI content that could pass for a real photo needs an AI label</li><li>Unlabeled realistic AI content can&#x27;t be recommended to new audiences</li><li>Profiles that repeatedly skip AI labels can lose recommendation eligibility</li><li>On Facebook, the AI creator label is being replaced with AI-generated Page</li></ul>
+        <div class="sources"><span>Sources</span><a href="https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/" target="_blank" rel="noopener">TechCrunch ↗</a><a href="https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked" target="_blank" rel="noopener">The Verge ↗</a><a href="https://www.engadget.com/2333080/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/" target="_blank" rel="noopener">Engadget ↗</a></div>
+      </article>
+      <article>
+        <time datetime="2026-12-02T15:53:04.574457+00:00">Wed 2 Dec · 15:53</time>
+        <h3>Update: Universal Credit back online six days after DWP cyber attack</h3>
+        <ul><li>Universal Credit online platform is back online after the cyber attack</li><li>DWP says systems are being restored in a careful, phased recovery</li><li>New online claims still need identity documents checked manually by staff</li><li>DWP has not given a timeline for when normal service will fully resume</li></ul>
+        <div class="sources"><span>Sources</span><a href="https://www.bbc.co.uk/news/articles/crp3e92v4z43o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">BBC Technology ↗</a></div>
+        <div class="tags"><a href="/topics/cybersecurity/">Cybersecurity and hacks</a></div>
+      </article>
+      <article>
+        <time datetime="2026-12-02T12:33:06.416260+00:00">Wed 2 Dec · 12:33</time>
+        <h3>Xerox UK printer QR codes lead to Chinese porn site after domain lapse</h3>
+        <ul><li>QR stickers on some Xerox printers in the UK link to a legacy Arena Group support domain</li><li>The domain expired and was bought by an anonymous party on October 12, per WHOIS records</li><li>Xerox says the issue is not a compromise of its systems and is running a replacement-label program</li><li>Customers are advised not to use the QR codes on legacy labels and can use standard service channels</li></ul>
+        <div class="sources"><span>Sources</span><a href="https://www.tomshardware.com/peripherals/printers/qr-code-stickers-on-some-xerox-uk-printers-reroute-to-adult-website-firm-allegedly-let-domain-registry-expire-new-owner-buys-url-to-siphon-to-nsfw-site" target="_blank" rel="noopener">Tom&#x27;s Hardware ↗</a><a href="https://arstechnica.com/gadgets/2026/12/xerox-printers-qr-codes-send-uk-users-to-chinese-porn/" target="_blank" rel="noopener">Ars Technica ↗</a></div>
+      </article>
+      <article>
+        <time datetime="2026-12-02T07:33:17.283197+00:00">Wed 2 Dec · 07:33</time>
+        <h3>Google adds AI training opt-out that keeps search history on</h3>
+        <ul><li>A new setting lets users opt out of AI training with history on</li><li>It reverses an earlier change that required turning off search history</li><li>It covers future activity in Search services, including Maps and Shopping</li><li>It rolls out in the coming months from the Search Services History page</li></ul>
+        <div class="sources"><span>Sources</span><a href="https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history" target="_blank" rel="noopener">The Verge ↗</a></div>
+        <div class="tags"><a href="/topics/google-android/">Google &amp; Android</a></div>
+      </article>
+    </section>
+    <section>
+      <h2>Tuesday 1 December</h2>
+      <article>
+        <time datetime="2026-12-01T18:33:02.525224+00:00">Tue 1 Dec · 18:33</time>
+        <h3>Google fixes Authenticator bug that locked iPhone users out of accounts</h3>
+        <ul><li>App crashed on launch for a subset of iOS users after version 5.2.2 update</li><li>Google halted the rollout and released a fix in version 5.2.3 on the App Store</li><li>Google says existing authenticator codes remain intact after updating</li><li>Google did not disclose how many users were affected</li></ul>
+        <div class="sources"><span>Sources</span><a href="https://techcrunch.com/2026/12/01/google-fixes-authenticator-bug-that-locked-iphone-users-out-of-their-accounts/" target="_blank" rel="noopener">TechCrunch ↗</a></div>
+        <div class="tags"><a href="/topics/apple/">Apple</a><a href="/topics/google-android/">Google &amp; Android</a></div>
+      </article>
+      <article>
+        <time datetime="2026-12-01T15:33:19.598535+00:00">Tue 1 Dec · 15:33</time>
+        <h3>Canada may take public web systems offline after AI-enabled hacks</h3>
+        <ul><li>Officials say the breaches involved AI-enabled hacking tools</li><li>Foreign Minister Anita Anand says a breach on November 25 hit export permits</li><li>Some webpages may go offline as a precaution during security patching</li><li>Anand says all services were restored by November 28</li></ul>
+        <div class="sources"><span>Sources</span><a href="https://techcrunch.com/2026/12/01/canada-may-take-some-public-services-offline-following-ai-powered-hacks-on-government-departments/" target="_blank" rel="noopener">TechCrunch ↗</a><a href="https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">BBC Technology ↗</a></div>
+        <div class="tags"><a href="/topics/cybersecurity/">Cybersecurity and hacks</a></div>
+      </article>
+      <article>
+        <time datetime="2026-12-01T12:33:04.496942+00:00">Tue 1 Dec · 12:33</time>
+        <h3>Spyware app UltraMob was reportedly on the App Store for six months</h3>
+        <ul><li>Developer Robco&#x27;s UltraMob could reportedly reach an iPhone&#x27;s mic and photos</li><li>It was packaged in MySupport, which claimed to run speed and call audio tests</li><li>Apple removed the app in September over hidden code that gathered data</li><li>Fewer than 5,000 people reportedly downloaded MySupport, per third-party data</li></ul>
+        <div class="sources"><span>Sources</span><a href="https://www.engadget.com/2331602/a-government-spyware-app-was-reportedly-on-the-app-store-for-six-months/" target="_blank" rel="noopener">Engadget ↗</a></div>
+        <div class="tags"><a href="/topics/cybersecurity/">Cybersecurity and hacks</a><a href="/topics/apple/">Apple</a></div>
+      </article>
+      <article>
+        <time datetime="2026-12-01T07:33:03.744822+00:00">Tue 1 Dec · 07:33</time>
+        <h3>Eight Sleep offers free replacements after update bricks older Pods</h3>
+        <ul><li>Eight Sleep confirmed an update made some older Pod models unusable</li><li>Affected Pods no longer respond, so they can&#x27;t be fixed remotely</li><li>Free repairs or replacements are offered, even out of warranty</li><li>Some users say replacements can take many days, depending on location</li></ul>
+        <div class="sources"><span>Sources</span><a href="https://techcrunch.com/2026/11/30/eight-sleep-offers-free-replacements-after-update-disables-some-of-its-older-devices/" target="_blank" rel="noopener">TechCrunch ↗</a></div>
+      </article>
+    </section>
+      <aside class="follow-card">
+        <p><strong>Get the next one in your feed.</strong>Follow technews.brief on Threads: up to five stories a day, every source linked.</p>
+        <a class="button primary" href="https://www.threads.com/@technews.brief" target="_blank" rel="noopener">Follow on Threads</a>
+      </aside>
+    <nav class="site bottom" aria-label="Site"><a href="/">Latest</a><a href="/topics/">Topics</a><a href="/archive/">Archive</a><a href="/about/">About</a></nav>
+    <footer>
+      Tech News Brief is run by Damien Conway in Ireland. Summaries are written by AI from the linked articles and
+      published automatically, without a person checking each one first. Read the original reporting for
+      the full story. <a href="/about/">How we work</a> · Updated Sun 6 Dec 2026, 16:12 (Dublin).
+    </footer>
+  </main>
+</body>
+</html>
