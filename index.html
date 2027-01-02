@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tech News Brief: tech news in brief, with links to every source</title>
+  <meta name="description" content="Short summaries of the day's most important tech stories, from AI and cybersecurity to privacy and science, each linked to the original reporting.">
+  <link rel="canonical" href="https://technewsbrief.net/">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta name="theme-color" content="#0F1525">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "Tech News Brief",
+      "alternateName": [
+        "technews.brief"
+      ],
+      "url": "https://technewsbrief.net/"
+    },
+    {
+      "@type": "Organization",
+      "name": "Tech News Brief",
+      "alternateName": [
+        "technews.brief"
+      ],
+      "url": "https://technewsbrief.net/",
+      "logo": "https://technewsbrief.net/logo-1080.png",
+      "sameAs": [
+        "https://www.threads.com/@technews.brief",
+        "https://www.instagram.com/technews.brief/"
+      ],
+      "email": "hello@technewsbrief.net"
+    }
+  ]
+}
+  </script>
+  <!-- Preview card when the link is shared -->
+  <meta property="og:site_name" content="Tech News Brief">
+  <meta property="og:title" content="Tech News Brief">
+  <meta property="og:description" content="The tech stories that matter, summarised from the original reporting. Up to five a day, every source linked.">
+  <meta property="og:image" content="https://technewsbrief.net/logo-1080.png">
+  <meta property="og:url" content="https://technewsbrief.net/">
+  <style>
+    /* Colours from the technews.brief logo */
+    :root { --bg: #0F1525; --bg-top: #12192C; --bg-bottom: #080C17; --card: #182039; --text: #F6F7FB;
+             --secondary: #D3D4D9; --muted: #AAADB4; --accent: #6EDEC5; --line: #26304B;
+             --edge: #66728F; /* outlines of clickable chips: 3.35:1 on the card colour (WCAG 1.4.11) */ }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg) linear-gradient(135deg, var(--bg-top), var(--bg-bottom)) fixed; color: var(--text);
+           font: 16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+    .bar { height: 6px; background: var(--accent); }
+    main { max-width: 680px; margin: 0 auto; padding: 16px 16px 48px; }
+    /* Text navigation (Latest, Topics, Archive, About); tap height 44px */
+    .topbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 20px; }
+    nav.site { display: flex; flex-wrap: wrap; gap: 0 20px; margin-left: auto; font-size: 14px; }
+    nav.site a { color: var(--secondary); text-decoration: none; padding: 12px 0; }
+    nav.site a:hover, nav.site a[aria-current] { color: var(--accent); }
+    nav.site.bottom { margin: 24px 0 0; }
+    @media (max-width: 599px) { nav.site { margin-left: 0; } }
+    header h1 { margin: 4px 0 0; font-size: 28px; color: var(--accent); display: flex; align-items: center; gap: 12px; }
+    header h1 img { width: 44px; height: 46px; }
+    header .promise { font-size: 18px; line-height: 1.45; color: var(--text); margin: 12px 0 6px; max-width: 34em; }
+    header .stance { font-size: 14px; color: var(--muted); margin: 0 0 16px; }
+    /* Buttons: the filled one is the page's main action (follow on Threads) */
+    .cta { display: flex; flex-wrap: wrap; gap: 10px; }
+    .button { min-height: 44px; display: inline-flex; align-items: center; border-radius: 999px; padding: 0 22px;
+              font-weight: 700; font-size: 16px; text-decoration: none; }
+    .button.primary { background: var(--accent); color: var(--bg); }
+    .button.secondary { border: 1px solid var(--accent); color: var(--accent); }
+    .follow-card { background: var(--card); border: 1px solid var(--accent); border-radius: 14px; padding: 18px 16px;
+                   margin: 4px 0 16px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; }
+    .follow-card p { margin: 0; color: var(--secondary); max-width: 32em; }
+    .follow-card strong { color: var(--text); display: block; font-size: 17px; }
+    h2 { margin: 36px 0 12px; font-size: 14px; letter-spacing: .06em; text-transform: uppercase; color: var(--secondary); }
+    h2.day { color: var(--accent); }
+    .edition { margin: 0 0 8px; color: var(--muted); font-size: 13px; }
+    article { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px; margin-bottom: 12px; }
+    time { color: var(--muted); font-size: 13px; }
+    h3 { margin: 4px 0 8px; font-size: 19px; line-height: 1.3; }
+    ul { margin: 0 0 12px; padding-left: 20px; }
+    li { margin-bottom: 4px; }
+    /* Wider screens: a bigger headline, and body text sized for about 75 characters a line */
+    @media (min-width: 600px) { h3 { font-size: 22px; line-height: 1.25; } li { font-size: 17px; } }
+    .sources { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    .sources span { color: var(--muted); font-size: 13px; margin-right: 2px; }
+    /* Outlined, so the headline stays the first thing on the card; filled on hover */
+    .sources a { color: var(--accent); border: 1px solid var(--accent); padding: 0 12px; min-height: 36px;
+                  display: inline-flex; align-items: center; border-radius: 999px;
+                  text-decoration: none; font-weight: 600; font-size: 14px; }
+    .sources a:hover { background: var(--accent); color: var(--bg); }
+    .end { margin-top: 28px; color: var(--secondary); }
+    .end a { color: var(--accent); }
+    footer { margin-top: 40px; color: var(--muted); font-size: 13px; }
+    .empty { color: var(--muted); }
+    footer a { color: var(--accent); }
+    .about h2 { margin: 32px 0 8px; font-size: 20px; letter-spacing: 0; text-transform: none; color: var(--accent); }
+    .about p, .about li { color: var(--secondary); }
+    .about a { color: var(--accent); }
+    .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+    .tags a { color: var(--secondary); border: 1px solid var(--edge); padding: 3px 10px; border-radius: 999px;
+              text-decoration: none; font-size: 13px; }
+    .tags a:hover { border-color: var(--accent); color: var(--accent); }
+    .brand a { display: flex; align-items: center; gap: 10px; font-size: 20px; font-weight: 700;
+               color: var(--accent); text-decoration: none; }
+    .brand img { width: 32px; height: 34px; }
+    h1.topic { margin: 22px 0 8px; font-size: 30px; line-height: 1.2; }
+    .intro { color: var(--secondary); margin: 0 0 14px; }
+    .count { color: var(--muted); font-size: 14px; }
+    .count a { color: var(--accent); }
+    .topic-list a { display: block; background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+                    padding: 16px; margin-bottom: 12px; color: var(--text); text-decoration: none; }
+    .topic-list a:hover { border-color: var(--accent); }
+    .topic-list h3 { color: var(--accent); }
+    .topic-list p { margin: 0 0 6px; color: var(--secondary); font-size: 15px; }
+  </style>
+</head>
+<body>
+  <div class="bar"></div>
+  <main>
+    <header>
+      <nav class="site" aria-label="Site"><a href="/topics/">Topics</a><a href="/archive/">Archive</a><a href="/about/">About</a></nav>
+      <h1><img src="/logo-mark.svg" alt="">Tech News Brief</h1>
+      <p class="promise">The tech stories that matter, summarised from the original reporting. Up to five a day, every source linked.</p>
+      <p class="stance">Accurate, not first. Written by AI, run by Damien Conway in Ireland.</p>
+      <div class="cta"><a class="button primary" href="https://www.threads.com/@technews.brief" target="_blank" rel="noopener">Follow on Threads</a><a class="button secondary" href="https://www.instagram.com/technews.brief/" target="_blank" rel="noopener">Instagram</a></div>
+    </header>
+    <section>
+      <h2 class="day">Saturday 2 January</h2>
+      <article>
+        <time datetime="2027-01-02T13:12:30.549457+00:00">Sat 2 Jan · 13:12</time>
+        <h3>Source code of 1988 Morris worm found by security researcher</h3>
+        <ul><li>Security researcher Sebastián García found six versions of the worm&#x27;s source</li><li>The worm spread to an estimated 10% of the internet, causing outages</li><li>A flaw delayed self-deletion until about 23 minutes after the worm started</li><li>Simulation suggests outages likely even if every duplicate was checked</li></ul>
+        <div class="sources"><span>Sources</span><a href="https://www.tomshardware.com/tech-industry/cyber-security/source-code-for-first-malware-that-broke-the-internet-finally-uncovered-1988-morris-bug-archive-reveals-six-versions-a-23-minute-self-destruct-bug-and-no-internet-mapping-code" target="_blank" rel="noopener">Tom&#x27;s Hardware ↗</a></div>
+      </article>
+      <article>
+        <time datetime="2027-01-02T07:32:54.427309+00:00">Sat 2 Jan · 07:32</time>
+        <h3>Google raises Pixel 11 prices by up to $350</h3>
+        <ul><li>Pixel 11 prices rose by up to $350, with Pro models hit hardest</li><li>Base Pixel 11 Pro now costs $1,199, not $1,099</li><li>Rises follow wider tech price hikes as AI demand strains memory and storage</li></ul>
+        <div class="sources"><span>Sources</span><a href="https://www.theverge.com/tech/1063999/google-pixel-11-price-hike" target="_blank" rel="noopener">The Verge ↗</a></div>
+        <div class="tags"><a href="/topics/ai-business/">AI companies and business</a><a href="/topics/google-android/">Google &amp; Android</a></div>
+      </article>
+      <p class="edition">In the Apple roundup on Instagram</p>
+      <article>
+        <time datetime="2027-01-02T10:34:49.922035+00:00">Sat 2 Jan · 10:34</time>
+        <h3>Apple roundup: week to 2 January</h3>
+        <ul><li>Dutch court rules Apple&#x27;s malware warning about Rave app was unlawful</li><li>Anthropic removes undisclosed Claude test that collected device data</li><li>Hackers are refining an iPhone exploit, researchers say</li><li>AirPods Pro 3 bug may be filling some iPhones&#x27; storage</li></ul>
+        <div class="sources"><span>Sources</span><a href="https://www.macrumors.com/2026/12/31/apple-blocked-app-malware-without-proof/" target="_blank" rel="noopener">1. MacRumors ↗</a><a href="https://www.macrumors.com/2026/12/29/anthropic-removes-claude-spyware/" target="_blank" rel="noopener">2. MacRumors ↗</a><a href="https://www.macrumors.com/2026/12/31/why-should-update-iphone-before-new-year/" target="_blank" rel="noopener">3. MacRumors ↗</a><a href="https://9to5mac.com/2026/12/29/airpods-pro-3-storage-bug-iphone/" target="_blank" rel="noopener">4. 9to5Mac ↗</a><a href="https://www.macrumors.com/2026/12/28/airpods-pro-3-storage-bug/" target="_blank" rel="noopener">4. MacRumors ↗</a></div>
+        <div class="tags"><a href="/topics/apple/">Apple</a></div>
+      </article>
+      <aside class="follow-card">
+        <p><strong>Get the next one in your feed.</strong>Follow technews.brief on Threads: up to five stories a day, every source linked.</p>
+        <a class="button primary" href="https://www.threads.com/@technews.brief" target="_blank" rel="noopener">Follow on Threads</a>
+      </aside>
+    </section>
+    <section>
+      <h2 class="day">Friday 1 January</h2>
+      <p class="edition">In the Evening digest on Instagram</p>
+      <article>
+        <time datetime="2027-01-01T18:32:37.937878+00:00">Fri 1 Jan · 18:32</time>
+        <h3>Plaud says an unauthorized party accessed some users&#x27; recordings</h3>
+        <ul><li>Recordings, transcriptions and AI summaries of some customers were accessed</li><li>Incident discovered December 15 in a limited portion of its AWS cloud storage</li><li>Affected users were notified by email, and Plaud has no evidence of misuse</li><li>Affected personal and team workspace users get 90 days of membership free</li></ul>
+        <div class="sources"><span>Sources</span><a href="https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/" target="_blank" rel="noopener">Engadget ↗</a></div>
+      </article>
+      <article>
+        <time datetime="2027-01-01T15:33:01.705987+00:00">Fri 1 Jan · 15:33</time>
+        <h3>Owner finds hidden program in Amazon toy phone firmware</h3>
+        <ul><li>Owner found a hidden program, but no SIM slot means it probably can&#x27;t connect</li><li>Same program sits in five other phones&#x27; firmware, and seems to work in four</li><li>Owner registered unowned singcong.com domain to stop others using it</li></ul>
+        <div class="sources"><span>Sources</span><a href="https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home" target="_blank" rel="noopener">aaddrick.com ↗</a></div>
+      </article>
+      <p class="edition">In the Morning digest on Instagram</p>
+      <article>
+        <time datetime="2027-01-01T12:33:44.871719+00:00">Fri 1 Jan · 12:33</time>
+        <h3>Codex Desktop sent raw code diffs to analytics, GitHub report says</h3>
+        <ul><li>Raw Git diffs went to analytics, including fake keys in untracked files</li><li>Model requests reported analytics disabled during the same turns</li><li>A file created between turns was also included in an upload</li></ul>
+        <div class="sources"><span>Sources</span><a href="https://github.com/openai/codex/issues/71902" target="_blank" rel="noopener">github.com ↗</a></div>
+      </article>
+      <article>
+        <time datetime="2027-01-01T07:32:36.400662+00:00">Fri 1 Jan · 07:32</time>
+        <h3>California law requires browsers to offer a privacy opt-out switch</h3>
+        <ul><li>Browsers must include an opt-out setting for selling or sharing user data</li><li>The law takes effect in 2027 but does not force people to use the setting</li><li>Chrome, Safari, Firefox and Edge offer the setting; Brave turns it on by default</li></ul>
+        <div class="sources"><span>Sources</span><a href="https://www.engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027/" target="_blank" rel="noopener">Engadget ↗</a></div>
+        <div class="tags"><a href="/topics/privacy-surveillance/">Privacy and surveillance</a></div>
+      </article>
+    </section>
+    <section>
+      <h2 class="day">Thursday 31 December</h2>
+      <p class="edition">In the Evening digest on Instagram</p>
+      <article>
+        <time datetime="2026-12-31T18:32:51.703295+00:00">Thu 31 Dec · 18:32</time>
+        <h3>Update: Claude users sue Anthropic over hidden Umber Finch telemetry</h3>
+        <ul><li>Two users filed a proposed class action against Anthropic on December 30</li><li>Anthropic says Umber Finch ran on fewer than 10% of Claude accounts</li><li>Complaint pleads 11 causes under California, Michigan and Texas law</li><li>Umber Finch could log hardware identifiers and keypresses</li></ul>
+        <div class="sources"><span>Sources</span><a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27" target="_blank" rel="noopener">Tom&#x27;s Hardware ↗</a></div>
+        <div class="tags"><a href="/topics/ai-safety-regulation/">AI safety and regulation</a></div>
+      </article>
+      <article>
+        <time datetime="2026-12-31T15:33:15.390557+00:00">Thu 31 Dec · 15:33</time>
+        <h3>Claude Desktop sent chat titles to tracker Sift, researcher finds</h3>
+        <ul><li>Plaintext chat titles were sent to Sift, a fraud-prevention service</li><li>Anthropic lists Sift as a subprocessor but didn&#x27;t disclose the cloaking</li><li>Software developer Priyesh&#x27;s audit confirmed the tracker on Mac and Windows</li><li>Anthropic stopped sharing chat titles and 41 query parameters with Sift</li></ul>
+        <div class="sources"><span>Sources</span><a href="https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers" target="_blank" rel="noopener">Tom&#x27;s Hardware ↗</a><a href="https://github.com/DavidBellamy/claude-sift-beacon-evidence" target="_blank" rel="noopener">github.com ↗</a></div>
+      </article>
+      <p class="edition">In the Morning digest on Instagram</p>
+      <article>
+        <time datetime="2026-12-31T12:33:16.764793+00:00">Thu 31 Dec · 12:33</time>
+        <h3>US law bans Chinese cars from US market until at least 2042</h3>
+        <ul><li>Ban covers importing, making and selling Chinese vehicles and related tech</li><li>Commerce Department can extend the ban indefinitely</li><li>Heavy-duty Chinese trucks and buses are banned until 2032</li><li>China&#x27;s foreign ministry spokesperson Mao Ning firmly opposes the measures</li></ul>
+        <div class="sources"><span>Sources</span><a href="https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">BBC Technology ↗</a></div>
+        <div class="tags"><a href="/topics/chips-china/">Chips and China</a></div>
+      </article>
+      <article>
+        <time datetime="2026-12-31T07:52:50.039987+00:00">Thu 31 Dec · 07:52</time>
+        <h3>UC Davis postdoctoral scholar Nicholas Card trains a speech implant</h3>
+        <ul><li>Four microelectrode arrays were implanted in Casey Harrell&#x27;s brain</li><li>A 15-person UC Davis team works with BrainGate on brain implants</li><li>Casey Harrell now uses cursor control to operate his computer</li><li>Card says the goal is a device that needs no lab team to diagnose problems</li></ul>
+        <div class="sources"><span>Sources</span><a href="https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/" target="_blank" rel="noopener">MIT Technology Review ↗</a></div>
+      </article>
+    </section>
+    <section>
+      <h2 class="day">Wednesday 30 December</h2>
+      <article>
+        <time datetime="2026-12-30T19:13:01.085261+00:00">Wed 30 Dec · 19:13</time>
+        <h3>Reed says graduate job ads fell nearly 80% in four years</h3>
+        <ul><li>Graduate jobs posted on Reed&#x27;s website fell from 180,000 to 40,000</li><li>Adzuna reports graduate vacancies down 43% year-over-year</li><li>Reed&#x27;s survey: 52% of hiring managers believe AI is reducing job opportunities</li><li>James Reed, chief executive and chair of Reed, says AI is devouring some jobs</li></ul>
+        <div class="sources"><span>Sources</span><a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-is-destroying-the-job-market-in-the-uk-a-recruitment-firm-reports-a-near-80-drop-in-jobs-for-graduates-and-programming-roles-are-among-the-most-impacted" target="_blank" rel="noopener">Tom&#x27;s Hardware ↗</a></div>
+        <div class="tags"><a href="/topics/ai-business/">AI companies and business</a></div>
+      </article>
+      <p class="edition">In the Evening digest on Instagram</p>
+      <article>
+        <time datetime="2026-12-30T15:33:02.714166+00:00">Wed 30 Dec · 15:33</time>
+        <h3>Snapchat settlement adds 90-minute daily time limit for teens</h3>
+        <ul><li>Settlement adds a 90-minute teen limit; payments could reach $500m</li><li>Teens get nighttime restrictions, feed controls and age verification</li><li>Parents alerted if teens befriend adults or show concerning search behavior</li><li>Photos that may contain nudity get on-device detection and warnings</li></ul>
+        <div class="sources"><span>Sources</span><a href="https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement" target="_blank" rel="noopener">The Verge ↗</a></div>
+      </article>
+      <article>
+        <time datetime="2026-12-30T12:52:58.410996+00:00">Wed 30 Dec · 12:52</time>
+        <h3>Apple to check public iCloud links for harmful content in iOS 27.3</h3>
+        <ul><li>Apple will check public iCloud links, but has not defined harmful content</li><li>Apple&#x27;s support page: &#x27;Anyone with the Link&#x27; shares lose end-to-end encryption</li><li>Flagged content may be removed or deleted, and accounts disabled or blocked</li><li>Release expected in December or January, per MacRumors</li></ul>
+        <div class="sources"><span>Sources</span><a href="https://www.engadget.com/2352889/what-apple-icloud-link-checks-mean/" target="_blank" rel="noopener">Engadget ↗</a></div>
+        <div class="tags"><a href="/topics/apple/">Apple</a></div>
+      </article>
+      <p class="edition">In the Morning digest on Instagram</p>
+      <article>
+        <time datetime="2026-12-30T07:33:01.722065+00:00">Wed 30 Dec · 07:33</time>
+        <h3>Google says hackers stole code for two of its Gemini AI models</h3>
+        <ul><li>Attacker used an employee credential to copy code for two Gemini models</li><li>Intrusion into a cloud test environment took place on 24 and 25 December</li><li>Google blocked the attacker and saw no sign of customer data access</li><li>Google is working with law enforcement to identify the attacker</li></ul>
+        <div class="sources"><span>Sources</span><a href="https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">BBC Technology ↗</a><a href="https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581" target="_blank" rel="noopener">The Register ↗</a><a href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/" target="_blank" rel="noopener">blog.google ↗</a></div>
+        <div class="tags"><a href="/topics/cybersecurity/">Cybersecurity and hacks</a><a href="/topics/google-android/">Google &amp; Android</a></div>
+      </article>
+    </section>
+    <section>
+      <h2 class="day">Tuesday 29 December</h2>
+      <article>
+        <time datetime="2026-12-29T19:13:02.762979+00:00">Tue 29 Dec · 19:13</time>
+        <h3>Samsung adds hearing aid features to some Galaxy Buds in the US</h3>
+        <ul><li>Galaxy Buds 3 Pro and Buds 4 Pro users in the US get hearing aid features</li><li>FDA approved the hearing aid for perceived mild to moderate hearing loss</li><li>Samsung says its five-minute hearing test sorts adults into seven levels</li><li>Noise protection cuts perceived noise by up to 20 decibels, Samsung says</li></ul>
+        <div class="sources"><span>Sources</span><a href="https://www.engadget.com/2359069/samsung-adds-hearing-aid-features-to-some-galaxy-buds-models-in-the-us/" target="_blank" rel="noopener">Engadget ↗</a></div>
+      </article>
+      <p class="edition">In the Evening digest on Instagram</p>
+      <article>
+        <time datetime="2026-12-29T15:32:53.828167+00:00">Tue 29 Dec · 15:32</time>
+        <h3>PlayStation privacy policy allows AI training with no clear opt-out</h3>
+        <ul><li>Sony&#x27;s policy says it may use personal data to develop and train AI</li><li>Sony has not confirmed whether player data is already used for training</li><li>Users have no dedicated opt-out, and the policy does not say which data is covered</li></ul>
+        <div class="sources"><span>Sources</span><a href="https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training" target="_blank" rel="noopener">The Verge ↗</a><a href="https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html" target="_blank" rel="noopener">notebookcheck.net ↗</a></div>
+        <div class="tags"><a href="/topics/privacy-surveillance/">Privacy and surveillance</a></div>
+      </article>
+      <p class="edition">In the Morning digest on Instagram</p>
+      <article>
+        <time datetime="2026-12-29T12:33:38.174078+00:00">Tue 29 Dec · 12:33</time>
+        <h3>Springer Nature websites offline for days after cyberattack</h3>
+        <ul><li>Nature and BioMed Central, which publish roughly 500 journals, are offline</li><li>Springer Nature detected the cyberattack on 24 December</li><li>Restoration is planned in phases, with no exact timeline given</li><li>Company says no evidence customer data or research records was impacted</li></ul>
+        <div class="sources"><span>Sources</span><a href="https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack" target="_blank" rel="noopener">The Verge ↗</a><a href="https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/" target="_blank" rel="noopener">Ars Technica ↗</a></div>
+        <div class="tags"><a href="/topics/cybersecurity/">Cybersecurity and hacks</a></div>
+      </article>
+      <article>
+        <time datetime="2026-12-29T07:33:07.981150+00:00">Tue 29 Dec · 07:33</time>
+        <h3>Old Fitbits keep core tracking after Google Health switch</h3>
+        <ul><li>Google began deleting Fitbit data not migrated on July 15</li><li>Steps, sleep, heart rate and calorie tracking should keep working</li><li>Advanced Health Guardian alerts need a newer Fitbit or a Pixel Watch</li><li>Fitbit API shut in October 2026, so apps like Strava may need reconnecting</li></ul>
+        <div class="sources"><span>Sources</span><a href="https://www.engadget.com/2354155/dont-throw-away-your-old-fitbit/" target="_blank" rel="noopener">Engadget ↗</a></div>
+        <div class="tags"><a href="/topics/privacy-surveillance/">Privacy and surveillance</a><a href="/topics/google-android/">Google &amp; Android</a></div>
+      </article>
+    </section>
+    <section>
+      <h2 class="day">Monday 28 December</h2>
+      <article>
+        <time datetime="2026-12-28T18:53:19.110036+00:00">Mon 28 Dec · 18:53</time>
+        <h3>Update: Trump says he won&#x27;t sign AI chip export bill; it becomes law</h3>
+        <ul><li>Trump says he will neither sign nor veto the bill, which becomes law 1 January</li><li>Bill essentially rules out Blackwell GPU shipments to China</li><li>Bill requires chip tracking and limits easing export rules for at least 18 months</li><li>Trump claims China scrapped US farm purchases; embassy hasn&#x27;t confirmed</li></ul>
+        <div class="sources"><span>Sources</span><a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/donald-trump-says-he-wont-sign-or-veto-new-ai-chip-restrictions-on-china-but-its-set-to-become-law-anyway-bundled-ai-legislation-will-pass-in-2027-with-veto-proof-majority" target="_blank" rel="noopener">Tom&#x27;s Hardware ↗</a><a href="https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act" target="_blank" rel="noopener">The Verge ↗</a><a href="https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/" target="_blank" rel="noopener">TechCrunch ↗</a></div>
+        <div class="tags"><a href="/topics/ai-safety-regulation/">AI safety and regulation</a><a href="/topics/chips-china/">Chips and China</a></div>
+      </article>
+      <p class="edition">In the Evening digest on Instagram</p>
+      <article>
+        <time datetime="2026-12-28T15:32:42.889762+00:00">Mon 28 Dec · 15:32</time>
+        <h3>Anthropic disables hidden Claude Desktop device-inspection test</h3>
+        <ul><li>Anthropic disabled Umber Finch, a hidden device-inspection tool in Claude Desktop</li><li>The tool ran 153 system queries and could tally keyboard and mouse actions</li><li>Anthropic says the test aimed to catch account farms and resellers</li><li>A December 28 patch for Windows, macOS and Linux does not include Umber Finch</li></ul>
+        <div class="sources"><span>Sources</span><a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse" target="_blank" rel="noopener">Tom&#x27;s Hardware ↗</a></div>
+      </article>
+      <p class="edition">In the Morning digest on Instagram</p>
+      <article>
+        <time datetime="2026-12-28T07:33:03.809314+00:00">Mon 28 Dec · 07:33</time>
+        <h3>EZTV torrent site hijacked with Windows malware</h3>
+        <ul><li>TorrentFreak found 498 of 500 tested EZTV torrents compromised</li><li>Almost all magnet links led to a zip disguised as the anime Devils&#x27; Crest</li><li>VirusTotal scans suggest some antivirus tools may not flag it</li><li>TorrentFreak found new EZTV uploads stayed safe only for a few minutes</li></ul>
+        <div class="sources"><span>Sources</span><a href="https://www.tomshardware.com/tech-industry/cyber-security/popular-torrent-site-eztv-hijacked-with-windows-malware-498-of-500-tested-listings-affected-some-antivirus-tools-fail-to-flag-it" target="_blank" rel="noopener">Tom&#x27;s Hardware ↗</a></div>
+        <div class="tags"><a href="/topics/cybersecurity/">Cybersecurity and hacks</a></div>
+      </article>
+    </section>
+    <section>
+      <h2 class="day">Sunday 27 December</h2>
+      <p class="edition">In the Daily digest on Instagram</p>
+      <article>
+        <time datetime="2026-12-27T18:32:42.608457+00:00">Sun 27 Dec · 18:32</time>
+        <h3>Vodafone says cyberattack accessed limited customer information</h3>
+        <ul><li>Fewer than 25,000 customers were affected, Vodafone said</li><li>Affected customers were notified directly and told how to protect themselves</li><li>No further suspicious activity has been detected since the incident</li></ul>
+        <div class="sources"><span>Sources</span><a href="https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/" target="_blank" rel="noopener">TechCrunch ↗</a></div>
+        <div class="tags"><a href="/topics/cybersecurity/">Cybersecurity and hacks</a></div>
+      </article>
+      <p class="edition">In the Space roundup on Instagram</p>
+      <article>
+        <time datetime="2026-12-27T15:55:56.430313+00:00">Sun 27 Dec · 15:55</time>
+        <h3>Space roundup: week to 27 December</h3>
+        <ul><li>SpaceX recovers both Starship stages from one orbital flight</li><li>NASA plans spacewalks to replace failed space station cooling pump</li><li>Congress is no longer reaffirming NASA&#x27;s Space Launch System rocket</li><li>SpaceX details restrictions on Starlink use in Ukraine</li></ul>
+        <div class="sources"><span>Sources</span><a href="https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/" target="_blank" rel="noopener">1. NASASpaceflight ↗</a><a href="https://www.spacescout.info/2026/12/starship-achieves-primary-goal-with-first-fully-recovered-flight/" target="_blank" rel="noopener">1. Space Scout ↗</a><a href="https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/" target="_blank" rel="noopener">1. Spaceflight Now ↗</a><a href="https://spaceflightnow.com/2026/12/24/nasa-orders-emergency-spacewalks-to-replace-space-station-cooling-system-pump/" target="_blank" rel="noopener">2. Spaceflight Now ↗</a><a href="https://spacepolicyonline.com/news/sudden-iss-cooling-loop-failure-prompts-at-least-two-evas-this-week/" target="_blank" rel="noopener">2. SpacePolicyOnline.com ↗</a><a href="https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/" target="_blank" rel="noopener">2. Ars Technica ↗</a><a href="https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system/" target="_blank" rel="noopener">3. Ars Technica ↗</a><a href="https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/" target="_blank" rel="noopener">4. Ars Technica ↗</a></div>
+        <div class="tags"><a href="/topics/space-science/">Space and science</a></div>
+      </article>
+      <p class="edition">In the Google &amp; Android roundup on Instagram</p>
+      <article>
+        <time datetime="2026-12-27T10:34:56.164471+00:00">Sun 27 Dec · 10:34</time>
+        <h3>Google &amp; Android roundup: week to 27 December</h3>
+        <ul><li>Deleted Google post said far fewer people click through to sources</li><li>Researcher says Google Gemini leaked other users&#x27; chat titles</li><li>GM is building a new OnStar AI Assistant with Google Cloud and Gemini</li><li>Italy probes Google and Microsoft over subscription usage limits</li></ul>
+        <div class="sources"><span>Sources</span><a href="https://www.engadget.com/2354185/google-admits-far-fewer-people-click-through-to-see-the-source-in-search/" target="_blank" rel="noopener">1. Engadget ↗</a><a href="https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites" target="_blank" rel="noopener">1. The Verge ↗</a><a href="https://9to5google.com/2026/12/21/google-ai-search-contract-is-breaking-deleted/" target="_blank" rel="noopener">1. 9to5Google ↗</a><a href="https://paul.koeck.dev/writeups/gemini-chat-titles" target="_blank" rel="noopener">2. paul.koeck.dev ↗</a><a href="https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/" target="_blank" rel="noopener">3. Google Blog ↗</a><a href="https://www.theregister.com/saas/2026/12/22/italy-probes-google-and-microsoft-over-moving-subscription-goalposts/5318161" target="_blank" rel="noopener">4. The Register ↗</a></div>
+        <div class="tags"><a href="/topics/google-android/">Google &amp; Android</a></div>
+      </article>
+    </section>
+    <section>
+      <h2 class="day">Saturday 26 December</h2>
+      <p class="edition">In the Daily digest on Instagram</p>
+      <article>
+        <time datetime="2026-12-26T18:32:31.644481+00:00">Sat 26 Dec · 18:32</time>
+        <h3>Blackboard takes LMS offline globally after security incident</h3>
+        <ul><li>Blackboard took its LMS offline as a precaution during a security incident</li><li>Teaching and learning are disrupted, the company says</li><li>Next update is due by 2pm EST</li></ul>
+        <div class="sources"><span>Sources</span><a href="https://status.blackboard.com/incidents/c35ypdd8l8zq" target="_blank" rel="noopener">status.blackboard.com ↗</a></div>
+      </article>
+    </section>
+      <aside class="follow-card">
+        <p><strong>Get the next one in your feed.</strong>Follow technews.brief on Threads: up to five stories a day, every source linked.</p>
+        <a class="button primary" href="https://www.threads.com/@technews.brief" target="_blank" rel="noopener">Follow on Threads</a>
+      </aside>
+    <p class="end">Earlier stories: browse <a href="/topics/">by topic</a> or <a href="/archive/">by month</a>.</p>
+    <footer>
+      Tech News Brief is run by Damien Conway in Ireland. Summaries are written by AI from the linked articles and
+      published automatically, without a person checking each one first. Read the original reporting for
+      the full story. <a href="/about/">How we work</a> · Updated Sat 2 Jan 2027, 16:10 (Dublin).
+    </footer>
+  </main>
+</body>
+</html>
